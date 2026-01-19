@@ -1,0 +1,21 @@
+#bg {
+  background-image: url("https://www.cpasitesolutions.com/cpa-websites/wp-content/uploads/2024/06/local-seo-for-bookeepers-1.png");
+  height: 500px;
+  width: 100%;
+  background-position: top;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.box {
+  height: 280px;
+  width: 600px;
+  background-color: rgba(160, 161, 161, 0.5);
+}
+#bg2 {
+  background-image: url("https://www.icu.ac.jp/en/assets/img/academics/ph_gs_ma_01.jpg");
+  height: 500px;
+  width: 100%;
+  background-position: top;
+  background-size: cover;
+  background-attachment: fixed;
+}
